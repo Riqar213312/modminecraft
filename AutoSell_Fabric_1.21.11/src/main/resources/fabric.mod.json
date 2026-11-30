@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "autosell",
+  "version": "${version}",
+  "name": "AutoSell",
+  "description": "Client-side helper for selling a selected item through a server GUI.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pl.autosell.AutoSellMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
