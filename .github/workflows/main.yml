@@ -5,6 +5,10 @@ on:
     branches: [ "main" ]
   workflow_dispatch:
 
+defaults:
+  run:
+    working-directory: AutoSell_Fabric_1.21.11
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -32,4 +36,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: minecraft-mod-jar
-          path: build/libs/*.jar
+          path: AutoSell_Fabric_1.21.11/build/libs/*.jar
